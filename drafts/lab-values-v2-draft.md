@@ -14,7 +14,6 @@ The document therefore moves from the most foundational principles of the Parker
 
 ## Do good work
 
-Do good work.
 
 High-quality research doesn't require publication in prestigious journals like *Lancet*, *Nature*, *Science*, or *Cell*. What matters most is that your work is logical, sound, thoughtfully designed, and useful for answering meaningful questions, even simple ones.
 
